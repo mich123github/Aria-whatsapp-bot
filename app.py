@@ -49,8 +49,8 @@ WHATSAPP_API_URL = f"https://graph.facebook.com/v20.0/{PHONE_NUMBER_ID}/messages
 
 # Configure Gemini
 genai.configure(api_key=GEMINI_API_KEY)
-model      = genai.GenerativeModel("gemini-1.5-flash")   # Free tier model
-vision_model = genai.GenerativeModel("gemini-1.5-flash") # Handles images too
+model      = genai.GenerativeModel("gemini-2.0-flash")   # Free tier model
+vision_model = genai.GenerativeModel("gemini-2.0-flash") # Handles images too
 
 # ─── IN-MEMORY SESSION STORE ──────────────────────────────────────────────────
 # For production, swap this with Redis or Supabase
